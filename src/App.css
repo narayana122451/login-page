@@ -1,0 +1,91 @@
+.App {
+  text-align: center;
+  background-color: #282c34;
+  min-height: 100vh;
+  color: white;
+  padding-top: 100px;
+}
+
+input {
+  width: 250px;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  font-size: 16px;
+}
+
+button {
+  background-color: #61dafb;
+  color: black;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: yellow;
+}
+
+.small-btn{
+  width: 180px;
+  padding: 8px;
+  font-size: 14px;
+}
+.small-btn {
+  background: none;
+  color: white;
+  border: none;
+  font-size: 12px;
+  cursor: pointer;
+  margin-left: -170px;
+}
+.App {
+  text-align: center;
+  background-color: #282c34;
+  min-height: 100vh;
+  color: white;
+  padding-top: 100px;
+}
+
+input {
+  width: 250px;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  font-size: 16px;
+}
+
+button {
+  background-color: #61dafb;
+  color: black;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.small-btn {
+  background: none;
+  color: white;
+  border: none;
+  font-size: 12px;
+  cursor: pointer;
+  margin-left: -170px;
+}
+.small-btn {
+  background: transparent;
+  color: white;
+  border: none;
+  font-size: 12px;
+  cursor: pointer;
+  margin-left: -170px;
+  padding: 0;
+}
+
+.small-btn:hover {
+  background: transparent;
+  color: white;
+}
